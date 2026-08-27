@@ -1,0 +1,7 @@
+{
+  "name": "BarterX - Seamless Swapping Marketplace",
+  "description": "Global money-free P2P exchange marketplace and PostgreSQL database architecture for seamless 2-way and circular 3-way barter escrow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
